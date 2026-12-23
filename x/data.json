@@ -1,4 +1,16 @@
 {
+"357617": {
+"rubrik": "Bisnis",
+"foto": "https://indonews.id/images/posts/1/2026/2026-12-23/99ce19bdaa17c34a99493ba35db38ce6_1.jpeg"
+},
+"357616": {
+"rubrik": "Nasional",
+"foto": "https://indonews.id/images/posts/1/2026/2026-12-23/c547925e85c99a7353a62fdf14eeff58_1.jpeg"
+},
+"357614": {
+"rubrik": "Nasional",
+"foto": "https://indonews.id/images/posts/1/2026/2026-12-23/e50dd0ff32c2560e47971eda2678dfe4_1.jpg"
+},
 "357609": {
 "rubrik": "Opini",
 "foto": "https://indonews.id/images/posts/1/2026/2026-12-23/728dcba8d277700aa08c313167c0fc3a_1.jpeg"
@@ -7,9 +19,21 @@
 "rubrik": "",
 "foto": "https://indonews.id/images/posts/1/2026/2026-12-23/d9f58510263f2246bfff084277d4ef6b_1.jpeg"
 },
+"357615": {
+"rubrik": "",
+"foto": "https://indonews.id/images/posts/1/2026/2026-12-23/1f641198d8643f1c9f7cef7bb47ce838_1.jpg"
+},
 "357607": {
 "rubrik": "Olah Raga",
 "foto": "https://indonews.id/images/posts/1/2026/2026-12-23/a47a8b1dfdd31d50ef34ff1da8cfa869_1.jpg"
+},
+"357613": {
+"rubrik": "Metropolitan",
+"foto": "https://indonews.id/images/posts/1/2026/2026-12-23/0ce7b8d68cae1ae19899aacbaccfcd77_1.jpg"
+},
+"357612": {
+"rubrik": "Metropolitan",
+"foto": "https://indonews.id/images/posts/1/2026/2026-12-23/efb02be4311530ca264227899c30cb3c_1.jpg"
 },
 "357611": {
 "rubrik": "Metropolitan",
@@ -106,33 +130,5 @@
 "357578": {
 "rubrik": "Nasional",
 "foto": "https://indonews.id/images/posts/1/2026/2026-12-22/be3d2cbd328a01611daa43590057f447_1.jpg"
-},
-"357577": {
-"rubrik": "Gaya Hidup",
-"foto": "https://indonews.id/images/posts/1/2026/2026-12-22/29ad1aa499d3a4b76f0c810494a851db_1.jpg"
-},
-"357585": {
-"rubrik": "Bisnis",
-"foto": "https://indonews.id/images/posts/1/2026/2026-12-22/1e003f905dbebae0025b080f9b6179fa_1.jpg"
-},
-"357576": {
-"rubrik": "Opini",
-"foto": "https://indonews.id/images/posts/1/2026/2026-12-22/2829b84b4d3cd1b0764aa64306c472c2_1.jpeg"
-},
-"357575": {
-"rubrik": "Nasional",
-"foto": "https://indonews.id/images/posts/1/2026/2026-12-22/0ea7dc9ab0a72950956ab3142346ac18_1.jpeg"
-},
-"357574": {
-"rubrik": "Opini",
-"foto": "https://indonews.id/images/posts/1/2026/2026-12-22/d53fbf65fc083c2785b905f50d74a800_1.jpg"
-},
-"357573": {
-"rubrik": "Nasional",
-"foto": "https://indonews.id/images/posts/1/2026/2026-12-22/e1724ffab85f69778d09bd6b84d495fc_1.jpg"
-},
-"357569": {
-"rubrik": "Internasional",
-"foto": "https://indonews.id/images/posts/1/2026/2026-12-22/4923be600649900caedddc895fec8308_1.jpg"
 }
 }
